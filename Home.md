@@ -7,14 +7,11 @@ Sistema de servicios con un deploy en cloud para lanzar protocolos y conocer su 
 * Node.js
 * NestJS
 * Heroku
-* MySQL/PostgreSQL?????
-* TypeORM/yarn???
-
-## Guía de instalación
-
-Losh pashosh
+* PostgreSQL
+* TypeORM
 
 ## Corriendo la aplicación
-otrosh pashosh
+
+
 
 ## Consideraciones de esta entrega
