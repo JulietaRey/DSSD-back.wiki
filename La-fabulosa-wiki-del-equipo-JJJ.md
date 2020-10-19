@@ -33,7 +33,7 @@ La aplicación cuenta con servicios tanto para iniciar protocolos como para pedi
 
 ### Sign up
 
-Para invocar este servicio, se debe enviar un **POST **a `/auth/signup` especificando en el body datos para los campos siguientes:
+Para invocar este servicio, se debe enviar un **POST** a `/auth/signup` especificando en el body datos para los campos siguientes:
 
 ```
 username
@@ -47,7 +47,7 @@ Luego del correcto envío de la solicitud, ya se podrá realizar el signin.
 
 ### Sign in
 
-Para realizar el sign in, se debe enviar un **POST **a `/auth/signin` especificando en el body datos para los campos siguientes:
+Para realizar el sign in, se debe enviar un **POST** a `/auth/signin` especificando en el body datos para los campos siguientes:
 ```
 username
 password
