@@ -33,7 +33,7 @@ La aplicación cuenta con servicios tanto para iniciar protocolos como para pedi
 
 ### Sign up
 
-Para invocar este servicio, se debe enviar un **POST** a `/auth/signup` especificando en el body datos para los campos siguientes:
+Para invocar este servicio, se debe enviar un **POST** a `https://dssd-2020-ytj.herokuapp.com/auth/signup` especificando en el body datos para los campos siguientes:
 
 ```
 username
@@ -47,7 +47,7 @@ Luego del correcto envío de la solicitud, ya se podrá realizar el signin.
 
 ### Sign in
 
-Para realizar el sign in, se debe enviar un **POST** a `/auth/signin` especificando en el body datos para los campos siguientes:
+Para realizar el sign in, se debe enviar un **POST** a `https://dssd-2020-ytj.herokuapp.com/auth/signin` especificando en el body datos para los campos siguientes:
 ```
 username
 password
@@ -57,7 +57,7 @@ La solicitud fallará si no se hizo el sign up previamente. Al hacerla correctam
 
 ### Iniciar protocolo
 
-Para iniciar un protocolo es necesario enviar una petición por **POST** a `/protocol/:id` donde ":id" corresponde al número que identifica al protocolo a ejecutar. Es necesario haber especificado el token de autorización obtenido previamente para realizar esta operación.
+Para iniciar un protocolo es necesario enviar una petición por **POST** a `https://dssd-2020-ytj.herokuapp.com/protocol/:id` donde ":id" corresponde al número que identifica al protocolo a ejecutar. Es necesario haber especificado el token de autorización obtenido previamente para realizar esta operación.
 
 #### Consideraciones de esta entrega
 
@@ -75,7 +75,7 @@ Devolverá un statusCode 500 y un message indicando que "Hubo un error lanzando 
 
 ### Consultando el estado de un protocolo
 
-Para consultar el estado de un protocolo es necesario enviar una petición por **GET** a `/protocol/:id/status` donde ":id" corresponde al número que identifica al protocolo que se quiere consultar. Es necesario haber especificado el token de autorización obtenido previamente para realizar esta operación.
+Para consultar el estado de un protocolo es necesario enviar una petición por **GET** a `https://dssd-2020-ytj.herokuapp.com/protocol/:id/status` donde ":id" corresponde al número que identifica al protocolo que se quiere consultar. Es necesario haber especificado el token de autorización obtenido previamente para realizar esta operación.
 
 #### Consideraciones de esta entrega
 
